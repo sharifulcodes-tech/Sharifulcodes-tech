@@ -16,10 +16,10 @@ Here are some ideas to get you started:
 -->
 ## Hi there, I'm Shariful 👋
 
-**Founder / Security Lead at [Codes.hub ISAC](https://github.com)** — an Information Sharing & Analysis Center based in Bangladesh dedicated to collaborative cyber threat intelligence and incident response.
+**Founder / Security Lead at [SharifilCodes.hub ISAC](https://github.com)** — an Information Sharing & Analysis Center based in Bangladesh dedicated to collaborative cyber threat intelligence and incident response.
 
 ### 🛡️ About Me & Codes.hub ISAC
-- 🔭 **Currently working on:** Building **Codes.hub ISAC** to strengthen collective cybersecurity resilience across Bangladesh and South Asia.
+- 🔭 **Currently working on:** Building **SharifulCodes.hub ISAC** to strengthen collective cybersecurity resilience across Bangladesh and South Asia.
 - 🌱 **Currently focusing on:** Threat Intelligence Sharing (IoCs & TTPs), Incident Coordination, and RFC 2350 security operations.
 - 👯 **Looking to collaborate on:** Open-source security tools, threat intelligence feeds, vulnerability advisories, and regional cyber defense initiatives.
 - 💬 **Ask me about:** Cyber Threat Intelligence (CTI), Incident Response, Vulnerability Management, and Web/App Security.
