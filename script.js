@@ -170,6 +170,18 @@ function renderContact(data) {
     .map((method) => `<span>${escapeHtml(method)}</span>`).join("");
   const internationalPayments = data.paymentMethods.international
     .map((method) => `<span>${escapeHtml(method)}</span>`).join("");
+  const socialLinks = [
+    ["TikTok", data.contact.socialLinks?.tiktok],
+    ["LinkedIn", data.contact.socialLinks?.linkedin],
+  ].filter(([, url]) => url).map(([label, url]) => `
+    <a href="${escapeHtml(safeHref(url))}" target="_blank" rel="noopener noreferrer">
+      ${escapeHtml(label)} <span aria-hidden="true">↗</span>
+    </a>`).join("");
+  const businessAddresses = (data.contact.addresses || []).map((address) => `
+    <div class="business-address">
+      <span>${escapeHtml(address.label)}</span>
+      <p>${escapeHtml(address.line)}</p>
+    </div>`).join("");
 
   return `
     <section class="contact-section section-pad" id="contact">
@@ -182,8 +194,10 @@ function renderContact(data) {
             <a class="secondary-email" href="mailto:${escapeHtml(data.contact.secondaryEmail)}">${escapeHtml(data.contact.secondaryEmail)}</a>
             <span class="contact-location">${escapeHtml(data.siteInfo.location)} · ${escapeHtml(data.siteInfo.operatingHours)}</span>
             <span class="contact-whatsapp">WhatsApp: ${escapeHtml(data.contact.whatsapp)}</span>
+            <div class="social-links">${socialLinks}</div>
           </div>
         </div>
+        ${businessAddresses ? `<div class="address-grid">${businessAddresses}</div>` : ""}
         <div class="contact-lower">
           <div class="portal-panel"><h3>Customer portals</h3><div class="portal-links">${portalLinks}</div></div>
           <div class="payment-panel">
@@ -269,6 +283,6 @@ fetch("site-data.json")
     sectionsRoot.innerHTML = `
       <section class="load-error container" role="alert">
         <h2>Service information is temporarily unavailable.</h2>
-        <p>Please refresh the page or contact <a href="mailto:Sharifulcodes@gmail.com">Sharifulcodes@gmail.com</a>.</p>
+        <p>Please refresh the page or contact <a href="mailto:Shariful_Admin@proton.me">Shariful_Admin@proton.me</a>.</p>
       </section>`;
   });
