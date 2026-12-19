@@ -1,7 +1,8 @@
 ## Hi there 👋
 
 <!--
-**sharifulcodes-tech/Sharifulcodes-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**sharifulcodes-tech/sharifulcodes-tech.duckdns.org
+** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
