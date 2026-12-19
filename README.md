@@ -33,5 +33,5 @@ Here are some ideas to get you started:
 
 ### 📫 Connect & Security Contact
 - **Primary Security Contact:** Sharifulcodes@gmail.com
-- **Secondary Contact:** hridoychadni314@gmail.com
+- **Secondary Contact:** Sharifulmd@zohomail.com
 - **Operating Hours:** 09:00 – 21:00 BST (Mon–Sat)
