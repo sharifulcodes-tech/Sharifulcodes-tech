@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 -->
 ## Hi there, I'm Shariful 👋
 
-**Founder / Security Lead at [SharifilCodes-tech ISAC](https://github.com)** — an Information Sharing & Analysis Center based in Bangladesh dedicated to collaborative cyber threat intelligence and incident response.
+**Founder / Security Lead at [sharifulcodes-tech.duckdns.org](https://github.com)** — an Information Sharing & Analysis Center based in Bangladesh dedicated to collaborative cyber threat intelligence and incident response.
 
 ### 🛡️ About Me & Codes.hub ISAC
 - 🔭 **Currently working on:** Building **SharifulCodes.hub ISAC** to strengthen collective cybersecurity resilience across Bangladesh and South Asia.
