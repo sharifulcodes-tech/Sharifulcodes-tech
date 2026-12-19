@@ -10,9 +10,19 @@
     "exchangeRateUSD": 120
   },
   "contact": {
-    "primaryEmail": "Sharifulcodes@gmail.com",
+    "primaryEmail": "Shariful_Admin@proton.me",
     "secondaryEmail": "Sharifulmd@zohomail.com",
     "whatsapp": "+8801XXXXXXXXX",
+    "socialLinks": {
+      "tiktok": "https://business.tiktok.com/account/create?source=TTAM_HOME",
+      "linkedin": "https://bd.linkedin.com/in/shariful-islam-md-chy-6a256a199"
+    },
+    "addresses": [
+      {
+        "label": "Bangladesh",
+        "line": "Khalek Showdagora Road, Ahmed Mia girls high school, Mannan nibash 7B, SOUTH MIDDLE HALISHAR 38 NO. WORD, Chattogram, 4235, Bangladesh"
+      }
+    ],
     "portalLinks": {
       "clientBilling": "https://duckdns.org",
       "ispSelfCare": "https://duckdns.org",
@@ -198,7 +208,7 @@
           "Incident Response & Server Hardening",
           "DDoS & WAF Mitigation Setup"
         ],
-        "orderUrl": "mailto:Sharifulcodes@gmail.com"
+        "orderUrl": "mailto:Shariful_Admin@proton.me"
       }
     ],
     "socialMediaAds": [
@@ -216,7 +226,7 @@
           "Pixel, catalog, tracking and conversion setup",
           "Account-access and platform handover"
         ],
-        "orderUrl": "mailto:Sharifulcodes@gmail.com"
+        "orderUrl": "mailto:Shariful_Admin@proton.me"
       },
       {
         "id": "social-ad-management",
@@ -231,7 +241,7 @@
           "A/B testing for ads and landing pages",
           "Owner-approved access and permissions"
         ],
-        "orderUrl": "mailto:Sharifulcodes@gmail.com"
+        "orderUrl": "mailto:Shariful_Admin@proton.me"
       }
     ]
   },
