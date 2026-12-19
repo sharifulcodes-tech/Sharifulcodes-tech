@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **sharifulcodes-tech/sharifulcodes-tech.duckdns.org
